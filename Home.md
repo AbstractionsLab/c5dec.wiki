@@ -1,1 +1,1 @@
-Welcome to the c5dec wiki!
+Welcome to the C5-DEC CAD wiki!
